@@ -31,7 +31,7 @@ headings, hand-built EPUB 3 output. CLI only, CPU only, resumable.
 需要 Python 3.9–3.12（在 3.11 上测试）。
 
 ```bash
-git clone https://github.com/2151649856sjs-create/ocr-epub.git
+git clone https://github.com/jin-shuo/ocr-epub.git
 cd ocr-epub
 python -m venv .venv
 
